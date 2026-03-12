@@ -70,6 +70,3 @@ synthetic_lab_reports/
 - Testing healthcare data extraction systems
 - Benchmarking document understanding models
 
-## License
-
-MIT
